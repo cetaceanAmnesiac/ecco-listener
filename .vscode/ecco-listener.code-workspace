@@ -1,0 +1,15 @@
+{
+  "folders": [
+    {
+      "name": "ecco-listener",
+      "path": ".."
+    }
+  ],
+  "settings": {
+    "editor.formatOnSave": false,
+    // "editor.formatOnSave": true,
+    // "editor.defaultFormatter": "esbenp.prettier-vscode",
+    // "prettier.configPath": "./tilde/.prettierrc",
+    "prettier.requireConfig": true
+  }
+}
